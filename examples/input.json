@@ -1,0 +1,16 @@
+{
+  "events": [
+    {
+      "stream": "a",
+      "sequence": 4
+    },
+    {
+      "stream": "a",
+      "sequence": 1
+    },
+    {
+      "stream": "a",
+      "sequence": 4
+    }
+  ]
+}

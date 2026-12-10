@@ -1,0 +1,17 @@
+{
+  "streams": {
+    "a": {
+      "missing_ranges": [
+        [
+          2,
+          3
+        ]
+      ],
+      "duplicates": [
+        4
+      ],
+      "out_of_order": 1
+    }
+  },
+  "event_count": 3
+}
